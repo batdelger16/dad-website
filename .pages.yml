@@ -1,0 +1,133 @@
+# Settings for the Pages CMS editor (https://pagescms.org).
+# Every text has a Mongolian and an English box. If one is empty, the site shows the other language.
+media:
+  input: uploads
+  output: uploads
+  categories: [image]
+
+content:
+  - name: site
+    label: Dad's website
+    type: file
+    path: content/site.json
+    fields:
+      - name: name_mn
+        label: Full name (Mongolian)
+        type: string
+      - name: name_en
+        label: Full name (English)
+        type: string
+      - name: title_mn
+        label: Title and university (Mongolian)
+        type: string
+      - name: title_en
+        label: Title and university (English)
+        type: string
+      - name: intro_mn
+        label: Short introduction (Mongolian)
+        type: text
+      - name: intro_en
+        label: Short introduction (English)
+        type: text
+      - name: portrait
+        label: Main portrait photo
+        type: image
+      - name: chapters
+        label: Life story chapters
+        type: object
+        list: true
+        description: Add, remove or drag to reorder chapters.
+        fields:
+          - name: years
+            label: Years
+            type: string
+          - name: title_mn
+            label: Chapter title (Mongolian)
+            type: string
+          - name: title_en
+            label: Chapter title (English)
+            type: string
+          - name: story_mn
+            label: Story (Mongolian)
+            type: text
+            description: Leave an empty line between paragraphs.
+          - name: story_en
+            label: Story (English)
+            type: text
+            description: Leave an empty line between paragraphs.
+      - name: research
+        label: Research and teaching
+        type: object
+        list: true
+        fields:
+          - name: title_mn
+            label: Topic (Mongolian)
+            type: string
+          - name: title_en
+            label: Topic (English)
+            type: string
+          - name: text_mn
+            label: Description (Mongolian)
+            type: text
+          - name: text_en
+            label: Description (English)
+            type: text
+      - name: publications
+        label: Publications
+        type: object
+        list: true
+        description: Write titles exactly as they were published.
+        fields:
+          - name: year
+            label: Year
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: details
+            label: Journal, publisher or co-authors
+            type: string
+          - name: link
+            label: Link (optional)
+            type: string
+      - name: photos
+        label: Photo gallery
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Photo
+            type: image
+          - name: caption_mn
+            label: Caption (Mongolian)
+            type: string
+          - name: caption_en
+            label: Caption (English)
+            type: string
+      - name: videos
+        label: Videos
+        type: object
+        list: true
+        fields:
+          - name: youtube_link
+            label: YouTube link
+            type: string
+            description: Paste the link from YouTube's Share button.
+          - name: title_mn
+            label: Title (Mongolian)
+            type: string
+          - name: title_en
+            label: Title (English)
+            type: string
+          - name: description_mn
+            label: Description (Mongolian)
+            type: string
+          - name: description_en
+            label: Description (English)
+            type: string
+      - name: contact_mn
+        label: Contact line at the bottom (Mongolian)
+        type: string
+      - name: contact_en
+        label: Contact line at the bottom (English)
+        type: string

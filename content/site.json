@@ -1,0 +1,37 @@
+{
+  "name_mn": "[Аавын овог нэр]",
+  "name_en": "[Dad's Full Name]",
+  "title_mn": "[Профессор, их сургуулийн нэр]",
+  "title_en": "[Professor, University name]",
+  "intro_mn": "[Түүнийг товч танилцуулсан нэг хоёр өгүүлбэр.]",
+  "intro_en": "[One or two sentences that sum up who he is.]",
+  "portrait": "",
+  "chapters": [
+    { "years": "[Years]", "title_mn": "Бага нас", "title_en": "Early years", "story_mn": "[Хаана төрж өссөн, гэр бүл, бага нас.]", "story_en": "[Where he was born, his family, and what growing up was like.]" },
+    { "years": "[Years]", "title_mn": "Боловсрол", "title_en": "Education", "story_mn": "[Сургууль, их сургууль, эрдмийн зэрэг.]", "story_en": "[Schools, university, degrees.]" },
+    { "years": "[Years]", "title_mn": "Багшлах ажил", "title_en": "Teaching career", "story_mn": "[Хаана, юу заасан, шавь нар.]", "story_en": "[Where and what he taught, his students.]" },
+    { "years": "[Years]", "title_mn": "Гэр бүл ба өнөөдөр", "title_en": "Family and today", "story_mn": "[Гэр бүл, сонирхол, өнөөдөр юу хийдэг.]", "story_en": "[Family, hobbies, and what he enjoys now.]" }
+  ],
+  "research": [
+    { "title_mn": "[Судалгааны чиглэл]", "title_en": "[Research area]", "text_mn": "[Товч тайлбар.]", "text_en": "[Short description.]" },
+    { "title_mn": "[Судалгааны чиглэл]", "title_en": "[Research area]", "text_mn": "[Товч тайлбар.]", "text_en": "[Short description.]" },
+    { "title_mn": "[Хичээлүүд]", "title_en": "[Courses taught]", "text_mn": "[Заасан хичээлүүд.]", "text_en": "[Courses he taught.]" }
+  ],
+  "publications": [
+    { "year": "[Year]", "title": "[Book or article title, as published]", "details": "[Journal or publisher]", "link": "" },
+    { "year": "[Year]", "title": "[Book or article title, as published]", "details": "[Journal or publisher]", "link": "" },
+    { "year": "[Year]", "title": "[Book or article title, as published]", "details": "[Journal or publisher]", "link": "" }
+  ],
+  "photos": [
+    { "image": "", "caption_mn": "[Тайлбар, он]", "caption_en": "[Caption, year]" },
+    { "image": "", "caption_mn": "[Тайлбар, он]", "caption_en": "[Caption, year]" },
+    { "image": "", "caption_mn": "[Тайлбар, он]", "caption_en": "[Caption, year]" },
+    { "image": "", "caption_mn": "[Тайлбар, он]", "caption_en": "[Caption, year]" }
+  ],
+  "videos": [
+    { "youtube_link": "", "title_mn": "[Бичлэгийн нэр]", "title_en": "[Video title]", "description_mn": "[Товч тайлбар]", "description_en": "[Short description]" },
+    { "youtube_link": "", "title_mn": "[Бичлэгийн нэр]", "title_en": "[Video title]", "description_mn": "[Товч тайлбар]", "description_en": "[Short description]" }
+  ],
+  "contact_mn": "Дурсамж, зураг хуваалцах бол [имэйл хаяг] руу бичнэ үү.",
+  "contact_en": "Want to share a memory or a photo? Email [email address]."
+}
