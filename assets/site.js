@@ -2,10 +2,10 @@
 // To change the words, edit content/site.json (or use the Pages CMS editor), not this file.
 (function () {
   var UI = {
-    mn: { story: 'Намтар', research: 'Судалгаа ба багшлал', publications: 'Бүтээлүүд', photos: 'Зургууд',
+    mn: { story: 'Намтар', research: 'Судалгаа ба багшлал', works: 'Бүтээлүүд', publications: 'Хэвлэгдсэн бүтээлүүд', photos: 'Зургууд',
           videos: 'Бичлэгүүд', readStory: 'Намтар унших', portrait: 'Хөрөг зураг', photo: 'Зураг',
           video: 'Бичлэг', family: 'Гэр бүл', view: 'Үзэх', error: 'Уучлаарай, агуулга ачаалж чадсангүй.' },
-    en: { story: 'Life story', research: 'Research & teaching', publications: 'Publications', photos: 'Photos',
+    en: { story: 'Life story', research: 'Research & teaching', works: 'Works', publications: 'Publications', photos: 'Photos',
           videos: 'Videos', readStory: 'Read his story', portrait: 'Portrait photo', photo: 'Photo',
           video: 'Video', family: 'Family', view: 'View', error: 'Sorry, the page content could not be loaded.' }
   };

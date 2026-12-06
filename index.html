@@ -15,9 +15,7 @@
     <div class="links">
       <a href="#story" data-ui="story"></a>
       <a href="#research" data-ui="research"></a>
-      <a href="#publications" data-ui="publications"></a>
-      <a href="#photos" data-ui="photos"></a>
-      <a href="#videos" data-ui="videos"></a>
+      <a href="#works" data-ui="works"></a>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" data-lang="mn">МОН</button>
         <button type="button" data-lang="en">ENG</button>
@@ -35,7 +33,7 @@
       <p class="intro" data-field="intro"></p>
       <div class="buttons">
         <a class="btn" href="#story" data-ui="readStory"></a>
-        <a class="btn btn-outline" href="#publications" data-ui="publications"></a>
+        <a class="btn btn-outline" href="#works" data-ui="works"></a>
       </div>
     </div>
   </section>
@@ -52,22 +50,29 @@
     <div id="research-list" class="cards"></div>
   </section>
 
-  <section id="publications" class="band">
-    <div class="narrow">
-      <h2 data-ui="publications"></h2>
-      <ol id="pub-list" class="pubs"></ol>
-    </div>
-  </section>
-
-  <section id="photos" class="wrap section">
-    <h2 data-ui="photos"></h2>
-    <div id="gallery" class="gallery"></div>
-  </section>
-
-  <section id="videos" class="band dark">
+  <section id="works" class="band">
     <div class="wrap">
-      <h2 data-ui="videos"></h2>
-      <div id="video-list" class="videos"></div>
+      <h2 data-ui="works"></h2>
+      <nav class="subnav" aria-label="Works">
+        <a href="#publications" data-ui="publications"></a>
+        <a href="#photos" data-ui="photos"></a>
+        <a href="#videos" data-ui="videos"></a>
+      </nav>
+
+      <div id="publications" class="sub">
+        <h3 class="subhead" data-ui="publications"></h3>
+        <ol id="pub-list" class="pubs narrow-left"></ol>
+      </div>
+
+      <div id="photos" class="sub">
+        <h3 class="subhead" data-ui="photos"></h3>
+        <div id="gallery" class="gallery"></div>
+      </div>
+
+      <div id="videos" class="sub">
+        <h3 class="subhead" data-ui="videos"></h3>
+        <div id="video-list" class="videos"></div>
+      </div>
     </div>
   </section>
 </main>
