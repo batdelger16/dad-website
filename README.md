@@ -9,7 +9,7 @@ Every text has a Mongolian box and an English box. If one is empty, the site sho
 1. Go to https://app.pagescms.org and sign in (or open the invite email).
 2. Open **Dad's website**.
 3. Change any text, click **Upload** to add photos, or paste a YouTube link for a video.
-4. Click **Save**. The live website updates in about a minute.
+4. Click **Save**. The live website updates in 1 to 2 minutes. If you still see the old version, refresh the page.
 
 Videos: upload them to YouTube as **Unlisted**, then copy the link from the Share button.
 

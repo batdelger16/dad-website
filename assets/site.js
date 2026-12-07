@@ -143,7 +143,7 @@
   lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
   lb.querySelector('.close').addEventListener('click', function () { lb.close(); });
 
-  fetch('content/site.json', { cache: 'no-cache' })
+  fetch('content/site.json?t=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { return r.json(); })
     .then(function (d) { data = d; render(); })
     .catch(function () {
