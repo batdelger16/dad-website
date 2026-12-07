@@ -1,11 +1,10 @@
 {
-  "name_mn": "Төмөр овогтой Жааваа",
+  "name_mn": "Т.Жааваа",
   "name_en": "Jaavaa Tumur",
   "title_mn": "Профессор · Монгол Улсын Их Сургууль, Эдийн Засгийн Дээд Сургууль",
   "title_en": "Professor · National University of Mongolia, School of Economics",
   "intro_mn": "[Түүнийг товч танилцуулсан нэг хоёр өгүүлбэр.]",
   "intro_en": "[One or two sentences that sum up who he is.]",
-  "portrait": "",
   "chapters": [
     {
       "years": "[Years]",
@@ -60,54 +59,45 @@
     {
       "year": "[Year]",
       "title": "[Book or article title, as published]",
-      "details": "[Journal or publisher]",
-      "link": ""
+      "details": "[Journal or publisher]"
     },
     {
       "year": "[Year]",
       "title": "[Book or article title, as published]",
-      "details": "[Journal or publisher]",
-      "link": ""
+      "details": "[Journal or publisher]"
     },
     {
       "year": "[Year]",
       "title": "[Book or article title, as published]",
-      "details": "[Journal or publisher]",
-      "link": ""
+      "details": "[Journal or publisher]"
     }
   ],
   "photos": [
     {
-      "image": "",
       "caption_mn": "[Тайлбар, он]",
       "caption_en": "[Caption, year]"
     },
     {
-      "image": "",
       "caption_mn": "[Тайлбар, он]",
       "caption_en": "[Caption, year]"
     },
     {
-      "image": "",
       "caption_mn": "[Тайлбар, он]",
       "caption_en": "[Caption, year]"
     },
     {
-      "image": "",
       "caption_mn": "[Тайлбар, он]",
       "caption_en": "[Caption, year]"
     }
   ],
   "videos": [
     {
-      "youtube_link": "",
       "title_mn": "[Бичлэгийн нэр]",
       "title_en": "[Video title]",
       "description_mn": "[Товч тайлбар]",
       "description_en": "[Short description]"
     },
     {
-      "youtube_link": "",
       "title_mn": "[Бичлэгийн нэр]",
       "title_en": "[Video title]",
       "description_mn": "[Товч тайлбар]",
