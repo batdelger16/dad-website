@@ -27,3 +27,4 @@ Videos: upload them to YouTube as **Unlisted**, then copy the link from the Shar
 - Photos are stored in `uploads/`.
 - `.pages.yml` tells the editor which fields to show.
 - The page is `index.html`, `assets/style.css` and `assets/site.js`. There is no build step.
+- After changing `assets/site.js` or `assets/style.css`, bump the `?v=` number in `index.html` so browsers load the new version.
