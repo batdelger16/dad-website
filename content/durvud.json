@@ -1,0 +1,427 @@
+{
+  "menu_mn": "Цагааннуур Дөрвөд",
+  "menu_en": "Tsagaannuur Durvud",
+  "intro_mn": "Цагааннуурын дөрвөдийн түүх, соёл, хүмүүсийн тухай ном, нийтлэл, бичлэгүүд. Нийтлэлүүдийг “Jaavaa’s Tsagaannuur Durvud, Bumbiin Medleg” цахим хуудаснаас уншиж болно.",
+  "intro_en": "Books, articles and recordings about the history, culture and people of the Durvud of Tsagaannuur. The articles are shared on the “Jaavaa’s Tsagaannuur Durvud, Bumbiin Medleg” online page.",
+  "link": "https://www.facebook.com/groups/262322958589601",
+  "groups": [
+    {
+      "title_mn": "Ном, товхимол",
+      "title_en": "Books and booklets",
+      "note_mn": "5 ном, товхимол",
+      "note_en": "5 books and booklets",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Цахим ном",
+      "title_en": "E-book",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "Jaavaa’s Tsagaannuur Durvud",
+          "title_en": "Jaavaa’s Tsagaannuur Durvud",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": "https://www.facebook.com/groups/262322958589601"
+        }
+      ]
+    },
+    {
+      "title_mn": "Түүх",
+      "title_en": "History",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Соёл, ахуй",
+      "title_en": "Culture and daily life",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "“100 жил” бүлэг",
+      "title_en": "“100 years” series",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Тахилгат овоо",
+      "title_en": "Sacred ovoo",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Хуврага, дуган",
+      "title_en": "Monks and temples",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Хох овог",
+      "title_en": "The Khokh clan",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Дуучид",
+      "title_en": "Singers",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Хуурчид, дуу",
+      "title_en": "Fiddle players and songs",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Алдартай хүмүүс",
+      "title_en": "Notable people",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Малчид",
+      "title_en": "Herders",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Баатрууд",
+      "title_en": "Heroes",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Видео: уртын дуу",
+      "title_en": "Videos: long songs",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Видео: Жангар",
+      "title_en": "Videos: Jangar epic",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Овгийн яриа",
+      "title_en": "Clan stories",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "Өглөг",
+          "title_en": "Uglug",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "Цэдэв",
+          "title_en": "Tsedev",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "Аюуш",
+          "title_en": "Ayush",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    }
+  ]
+}

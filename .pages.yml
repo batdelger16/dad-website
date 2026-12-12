@@ -1,4 +1,4 @@
-# Settings for the Pages CMS editor (https://pagescms.org).
+# Pages CMS editor settings (https://pagescms.org).
 # Every text has a Mongolian and an English box. If one is empty, the site shows the other language.
 media:
   input: uploads
@@ -7,127 +7,462 @@ media:
 
 content:
   - name: site
-    label: Dad's website
+    label: "Ерөнхий / General"
     type: file
     path: content/site.json
     fields:
       - name: name_mn
-        label: Full name (Mongolian)
+        label: "Нэр (дээд мөр) / Short name (Монгол)"
         type: string
       - name: name_en
-        label: Full name (English)
+        label: "Нэр (дээд мөр) / Short name (English)"
+        type: string
+      - name: fullname_mn
+        label: "Бүтэн нэр / Full name (Монгол)"
+        type: string
+      - name: fullname_en
+        label: "Бүтэн нэр / Full name (English)"
         type: string
       - name: title_mn
-        label: Title and university (Mongolian)
+        label: "Цол, сургууль / Title and university (Монгол)"
         type: string
       - name: title_en
-        label: Title and university (English)
+        label: "Цол, сургууль / Title and university (English)"
+        type: string
+      - name: portrait
+        label: "Хөрөг зураг / Portrait"
+        type: image
+      - name: facebook
+        label: "Facebook хуудас / page"
+        type: string
+      - name: contact_mn
+        label: "Холбоо барих мөр / Contact line (Монгол)"
+        type: string
+      - name: contact_en
+        label: "Холбоо барих мөр / Contact line (English)"
+        type: string
+  - name: home
+    label: "1. Нүүр / Home"
+    type: file
+    path: content/home.json
+    fields:
+      - name: menu_mn
+        label: "Цэсний нэр / Menu name (Монгол)"
+        type: string
+      - name: menu_en
+        label: "Цэсний нэр / Menu name (English)"
+        type: string
+      - name: intro_heading_mn
+        label: "Танилцуулга гарчиг / Introduction heading (Монгол)"
+        type: string
+      - name: intro_heading_en
+        label: "Танилцуулга гарчиг / Introduction heading (English)"
         type: string
       - name: intro_mn
-        label: Short introduction (Mongolian)
+        label: "Танилцуулга / Introduction (Монгол)"
         type: text
+        description: "Догол мөр хооронд хоосон мөр үлдээнэ. Leave an empty line between paragraphs."
       - name: intro_en
-        label: Short introduction (English)
+        label: "Танилцуулга / Introduction (English)"
         type: text
-      - name: portrait
-        label: Main portrait photo
-        type: image
-      - name: chapters
-        label: Life story chapters
+      - name: cv_heading_mn
+        label: "Анкет гарчиг / CV heading (Монгол)"
+        type: string
+      - name: cv_heading_en
+        label: "Анкет гарчиг / CV heading (English)"
+        type: string
+      - name: cv
+        label: "Анкет / CV"
         type: object
         list: true
-        description: Add, remove or drag to reorder chapters.
         fields:
           - name: years
-            label: Years
-            type: string
-          - name: title_mn
-            label: Chapter title (Mongolian)
-            type: string
-          - name: title_en
-            label: Chapter title (English)
-            type: string
-          - name: story_mn
-            label: Story (Mongolian)
-            type: text
-            description: Leave an empty line between paragraphs.
-          - name: story_en
-            label: Story (English)
-            type: text
-            description: Leave an empty line between paragraphs.
-      - name: research
-        label: Research and teaching
-        type: object
-        list: true
-        fields:
-          - name: title_mn
-            label: Topic (Mongolian)
-            type: string
-          - name: title_en
-            label: Topic (English)
+            label: "Он / Years"
             type: string
           - name: text_mn
-            label: Description (Mongolian)
-            type: text
+            label: "Текст / Text (Монгол)"
+            type: string
           - name: text_en
-            label: Description (English)
-            type: text
-      - name: publications
-        label: Publications
+            label: "Текст / Text (English)"
+            type: string
+      - name: positions_heading_mn
+        label: "Албан тушаал гарчиг / Positions heading (Монгол)"
+        type: string
+      - name: positions_heading_en
+        label: "Албан тушаал гарчиг / Positions heading (English)"
+        type: string
+      - name: positions
+        label: "Албан тушаал / Positions"
         type: object
         list: true
-        description: Write titles exactly as they were published.
         fields:
-          - name: year
-            label: Year
+          - name: text_mn
+            label: "Текст / Text (Монгол)"
+            type: text
+          - name: text_en
+            label: "Текст / Text (English)"
+            type: text
+      - name: works_heading_mn
+        label: "Бүтээлийн жагсаалт гарчиг / Works heading (Монгол)"
+        type: string
+      - name: works_heading_en
+        label: "Бүтээлийн жагсаалт гарчиг / Works heading (English)"
+        type: string
+      - name: works_stats
+        label: "Бүтээлийн тоо / Work counts"
+        type: object
+        list: true
+        fields:
+          - name: number
+            label: "Тоо / Number"
             type: string
-          - name: title
-            label: Title
+          - name: label_mn
+            label: "Нэр (Монгол)"
             type: string
-          - name: details
-            label: Journal, publisher or co-authors
+          - name: label_en
+            label: "Label (English)"
             type: string
-          - name: link
-            label: Link (optional)
-            type: string
+      - name: ebooks_heading_mn
+        label: "Цахим ном гарчиг / E-book heading (Монгол)"
+        type: string
+      - name: ebooks_heading_en
+        label: "Цахим ном гарчиг / E-book heading (English)"
+        type: string
+      - name: ebooks_note_mn
+        label: "Цахим ном тайлбар / E-book note (Монгол)"
+        type: text
+      - name: ebooks_note_en
+        label: "Цахим ном тайлбар / E-book note (English)"
+        type: text
+      - name: photos_heading_mn
+        label: "Фото гарчиг / Photos heading (Монгол)"
+        type: string
+      - name: photos_heading_en
+        label: "Фото гарчиг / Photos heading (English)"
+        type: string
       - name: photos
-        label: Photo gallery
+        label: "Фото / Photos"
         type: object
         list: true
         fields:
           - name: image
-            label: Photo
+            label: "Зураг / Photo"
             type: image
           - name: caption_mn
-            label: Caption (Mongolian)
+            label: "Тайлбар / Caption (Монгол)"
             type: string
           - name: caption_en
-            label: Caption (English)
+            label: "Тайлбар / Caption (English)"
             type: string
-      - name: videos
-        label: Videos
+  - name: works
+    label: "Бүтээлийн жагсаалт / List of works"
+    type: file
+    path: content/works.json
+    fields:
+      - name: items
+        label: "Бүтээлүүд / Works"
         type: object
+        description: "Шинэ бүтээл нэмэх бол + товч дарна. Click + to add a work."
         list: true
         fields:
-          - name: youtube_link
-            label: YouTube link
+          - name: year
+            label: "Он / Year"
             type: string
-            description: Paste the link from YouTube's Share button.
+          - name: title
+            label: "Нэр (хэвлэгдсэнээр) / Title as published"
+            type: string
+          - name: details
+            label: "Бүрэн эшлэл / Full citation"
+            type: text
+          - name: language
+            label: "Хэл / Language"
+            type: select
+            options:
+              values:
+                - { value: mn, label: Монгол }
+                - { value: ru, label: Орос / Russian }
+                - { value: en, label: Англи / English }
+          - name: category
+            label: "Төрөл / Type"
+            type: select
+            options:
+              values:
+                - { value: dissertation, label: Диссертаци / Dissertation }
+                - { value: monograph, label: Нэг сэдэвт бүтээл / Monograph }
+                - { value: report, label: Төслийн тайлан / Project report }
+                - { value: handbook, label: Гарын авлага / Handbook }
+                - { value: textbook, label: Сурах бичиг / Textbook }
+                - { value: article, label: ЭШ өгүүлэл / Research paper }
+                - { value: conference, label: Хурлын илтгэл / Conference paper }
+          - name: ebook
+            label: "Цахим ном мөн үү / Is an e-book"
+            type: boolean
+          - name: link
+            label: "Холбоос / Link"
+            type: string
+  - name: research
+    label: "2. Судалгааны бүтээл / Research"
+    type: file
+    path: content/research.json
+    fields:
+      - name: menu_mn
+        label: "Цэсний нэр / Menu name (Монгол)"
+        type: string
+      - name: menu_en
+        label: "Цэсний нэр / Menu name (English)"
+        type: string
+      - name: intro_mn
+        label: "Танилцуулга / Introduction (Монгол)"
+        type: text
+      - name: intro_en
+        label: "Танилцуулга / Introduction (English)"
+        type: text
+      - name: groups
+        label: "Бүлгүүд / Groups"
+        type: object
+        description: "Бүлэг нэмэх, устгах, чирж эрэмбэлэх боломжтой. Add, remove or drag groups."
+        list: true
+        fields:
           - name: title_mn
-            label: Title (Mongolian)
+            label: "Бүлгийн нэр / Group name (Монгол)"
             type: string
           - name: title_en
-            label: Title (English)
+            label: "Бүлгийн нэр / Group name (English)"
             type: string
-          - name: description_mn
-            label: Description (Mongolian)
+          - name: note_mn
+            label: "Тайлбар / Note (Монгол)"
             type: string
-          - name: description_en
-            label: Description (English)
+          - name: note_en
+            label: "Тайлбар / Note (English)"
             type: string
-      - name: contact_mn
-        label: Contact line at the bottom (Mongolian)
+          - name: items
+            label: "Зүйлс / Items"
+            type: object
+            list: true
+            fields:
+              - name: title_mn
+                label: "Гарчиг / Title (Монгол)"
+                type: string
+              - name: title_en
+                label: "Гарчиг / Title (English)"
+                type: string
+              - name: year
+                label: "Он / Year"
+                type: string
+              - name: text_mn
+                label: "Текст / Text (Монгол)"
+                type: text
+              - name: text_en
+                label: "Текст / Text (English)"
+                type: text
+              - name: image
+                label: "Зураг / Photo"
+                type: image
+              - name: youtube_link
+                label: "YouTube холбоос / link"
+                type: string
+                description: "YouTube-ийн Share товчноос хуулна уу. Paste the link from YouTube Share."
+              - name: link
+                label: "Бусад холбоос / Other link"
+                type: string
+  - name: durvud
+    label: "3. Цагааннуур Дөрвөд"
+    type: file
+    path: content/durvud.json
+    fields:
+      - name: menu_mn
+        label: "Цэсний нэр / Menu name (Монгол)"
         type: string
-      - name: contact_en
-        label: Contact line at the bottom (English)
+      - name: menu_en
+        label: "Цэсний нэр / Menu name (English)"
         type: string
+      - name: intro_mn
+        label: "Танилцуулга / Introduction (Монгол)"
+        type: text
+      - name: intro_en
+        label: "Танилцуулга / Introduction (English)"
+        type: text
+      - name: link
+        label: "Цахим хуудас / Online page link"
+        type: string
+      - name: groups
+        label: "Бүлгүүд / Groups"
+        type: object
+        description: "Бүлэг нэмэх, устгах, чирж эрэмбэлэх боломжтой. Add, remove or drag groups."
+        list: true
+        fields:
+          - name: title_mn
+            label: "Бүлгийн нэр / Group name (Монгол)"
+            type: string
+          - name: title_en
+            label: "Бүлгийн нэр / Group name (English)"
+            type: string
+          - name: note_mn
+            label: "Тайлбар / Note (Монгол)"
+            type: string
+          - name: note_en
+            label: "Тайлбар / Note (English)"
+            type: string
+          - name: items
+            label: "Зүйлс / Items"
+            type: object
+            list: true
+            fields:
+              - name: title_mn
+                label: "Гарчиг / Title (Монгол)"
+                type: string
+              - name: title_en
+                label: "Гарчиг / Title (English)"
+                type: string
+              - name: year
+                label: "Он / Year"
+                type: string
+              - name: text_mn
+                label: "Текст / Text (Монгол)"
+                type: text
+              - name: text_en
+                label: "Текст / Text (English)"
+                type: text
+              - name: image
+                label: "Зураг / Photo"
+                type: image
+              - name: youtube_link
+                label: "YouTube холбоос / link"
+                type: string
+                description: "YouTube-ийн Share товчноос хуулна уу. Paste the link from YouTube Share."
+              - name: link
+                label: "Бусад холбоос / Other link"
+                type: string
+  - name: bumba
+    label: "4. Бумбын мэдлэг"
+    type: file
+    path: content/bumba.json
+    fields:
+      - name: menu_mn
+        label: "Цэсний нэр / Menu name (Монгол)"
+        type: string
+      - name: menu_en
+        label: "Цэсний нэр / Menu name (English)"
+        type: string
+      - name: intro_mn
+        label: "Танилцуулга / Introduction (Монгол)"
+        type: text
+      - name: intro_en
+        label: "Танилцуулга / Introduction (English)"
+        type: text
+      - name: link
+        label: "Цахим хуудас / Online page link"
+        type: string
+      - name: groups
+        label: "Бүлгүүд / Groups"
+        type: object
+        description: "Бүлэг нэмэх, устгах, чирж эрэмбэлэх боломжтой. Add, remove or drag groups."
+        list: true
+        fields:
+          - name: title_mn
+            label: "Бүлгийн нэр / Group name (Монгол)"
+            type: string
+          - name: title_en
+            label: "Бүлгийн нэр / Group name (English)"
+            type: string
+          - name: note_mn
+            label: "Тайлбар / Note (Монгол)"
+            type: string
+          - name: note_en
+            label: "Тайлбар / Note (English)"
+            type: string
+          - name: items
+            label: "Зүйлс / Items"
+            type: object
+            list: true
+            fields:
+              - name: title_mn
+                label: "Гарчиг / Title (Монгол)"
+                type: string
+              - name: title_en
+                label: "Гарчиг / Title (English)"
+                type: string
+              - name: year
+                label: "Он / Year"
+                type: string
+              - name: text_mn
+                label: "Текст / Text (Монгол)"
+                type: text
+              - name: text_en
+                label: "Текст / Text (English)"
+                type: text
+              - name: image
+                label: "Зураг / Photo"
+                type: image
+              - name: youtube_link
+                label: "YouTube холбоос / link"
+                type: string
+                description: "YouTube-ийн Share товчноос хуулна уу. Paste the link from YouTube Share."
+              - name: link
+                label: "Бусад холбоос / Other link"
+                type: string
+  - name: videos
+    label: "5. Видео / Videos"
+    type: file
+    path: content/videos.json
+    fields:
+      - name: menu_mn
+        label: "Цэсний нэр / Menu name (Монгол)"
+        type: string
+      - name: menu_en
+        label: "Цэсний нэр / Menu name (English)"
+        type: string
+      - name: intro_mn
+        label: "Танилцуулга / Introduction (Монгол)"
+        type: text
+      - name: intro_en
+        label: "Танилцуулга / Introduction (English)"
+        type: text
+      - name: groups
+        label: "Бүлгүүд / Groups"
+        type: object
+        description: "Бүлэг нэмэх, устгах, чирж эрэмбэлэх боломжтой. Add, remove or drag groups."
+        list: true
+        fields:
+          - name: title_mn
+            label: "Бүлгийн нэр / Group name (Монгол)"
+            type: string
+          - name: title_en
+            label: "Бүлгийн нэр / Group name (English)"
+            type: string
+          - name: note_mn
+            label: "Тайлбар / Note (Монгол)"
+            type: string
+          - name: note_en
+            label: "Тайлбар / Note (English)"
+            type: string
+          - name: items
+            label: "Зүйлс / Items"
+            type: object
+            list: true
+            fields:
+              - name: title_mn
+                label: "Гарчиг / Title (Монгол)"
+                type: string
+              - name: title_en
+                label: "Гарчиг / Title (English)"
+                type: string
+              - name: year
+                label: "Он / Year"
+                type: string
+              - name: text_mn
+                label: "Текст / Text (Монгол)"
+                type: text
+              - name: text_en
+                label: "Текст / Text (English)"
+                type: text
+              - name: image
+                label: "Зураг / Photo"
+                type: image
+              - name: youtube_link
+                label: "YouTube холбоос / link"
+                type: string
+                description: "YouTube-ийн Share товчноос хуулна уу. Paste the link from YouTube Share."
+              - name: link
+                label: "Бусад холбоос / Other link"
+                type: string

@@ -3,83 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Biography</title>
+<title>Т.Жааваа</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="topbar">
-  <nav class="wrap nav">
-    <a href="#top" class="brand" data-field="name"></a>
-    <div class="links">
-      <a href="#story" data-ui="story"></a>
-      <a href="#research" data-ui="research"></a>
-      <a href="#works" data-ui="works"></a>
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" data-lang="mn">МОН</button>
-        <button type="button" data-lang="en">ENG</button>
-      </div>
+  <div class="wrap nav">
+    <a href="#/home" class="brand" data-field="name"></a>
+    <nav class="links" id="menu" aria-label="Menu"></nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="mn">МОН</button>
+      <button type="button" data-lang="en">ENG</button>
     </div>
-  </nav>
+  </div>
 </header>
 
-<main>
-  <section id="top" class="wrap hero">
-    <div class="portrait" id="portrait"><span data-ui="portrait"></span></div>
-    <div class="hero-text">
-      <p class="eyebrow" data-field="title"></p>
-      <h1 data-field="name"></h1>
-      <p class="intro" data-field="intro"></p>
-      <div class="buttons">
-        <a class="btn" href="#story" data-ui="readStory"></a>
-        <a class="btn btn-outline" href="#works" data-ui="works"></a>
-      </div>
-    </div>
-  </section>
+<main id="page" tabindex="-1"></main>
 
-  <section id="story" class="band">
-    <div class="narrow">
-      <h2 data-ui="story"></h2>
-      <div id="chapters"></div>
-    </div>
-  </section>
-
-  <section id="research" class="wrap section">
-    <h2 data-ui="research"></h2>
-    <div id="research-list" class="cards"></div>
-  </section>
-
-  <section id="works" class="band">
-    <div class="wrap">
-      <h2 data-ui="works"></h2>
-      <nav class="subnav" aria-label="Works">
-        <a href="#publications" data-ui="publications"></a>
-        <a href="#photos" data-ui="photos"></a>
-        <a href="#videos" data-ui="videos"></a>
-      </nav>
-
-      <div id="publications" class="sub">
-        <h3 class="subhead" data-ui="publications"></h3>
-        <ol id="pub-list" class="pubs narrow-left"></ol>
-      </div>
-
-      <div id="photos" class="sub">
-        <h3 class="subhead" data-ui="photos"></h3>
-        <div id="gallery" class="gallery"></div>
-      </div>
-
-      <div id="videos" class="sub">
-        <h3 class="subhead" data-ui="videos"></h3>
-        <div id="video-list" class="videos"></div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer id="contact" class="wrap footer">
-  <p data-field="contact"></p>
-  <p id="copyright"></p>
+<footer class="footer-band">
+  <div class="wrap footer">
+    <p data-field="contact"></p>
+    <p><a id="fb-link" href="#" target="_blank" rel="noopener">Facebook</a> · <span id="copyright"></span></p>
+  </div>
 </footer>
 
 <dialog id="lightbox">
