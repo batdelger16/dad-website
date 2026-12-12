@@ -115,9 +115,9 @@
   "photos_heading_en": "Photos",
   "photos": [
     {
-      "image": "",
-      "caption_mn": "[Тайлбар, он]",
-      "caption_en": "[Caption, year]"
+      "image": "uploads/library.jpg",
+      "caption_mn": "Номын дэлгүүрт",
+      "caption_en": "In a bookstore"
     },
     {
       "image": "",
