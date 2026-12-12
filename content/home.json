@@ -1,0 +1,138 @@
+{
+  "menu_mn": "Нүүр",
+  "menu_en": "Home",
+  "intro_heading_mn": "Танилцуулга",
+  "intro_heading_en": "Introduction",
+  "intro_mn": "Хиад Төмөрийн Жааваа нь нягтлан бодогч, эдийн засагч мэргэжилтэй. 1993 онд эдийн засгийн ухааны доктор (Ph.D), 1996 онд дэд профессор, 2003 онд шинжлэх ухааны доктор (Sc.D), 2006 онд профессор цол авсан. 1995 онд Монгол Улсын мэргэшсэн нягтлан бодогч болж, 1998 оноос Ази, Номхон далайн бүсийн аудиторын эрхтэй болсон.\n\nARC судалгааны төв, Азийн бүсийн POSCO TJ Park, CIMA-гийн Seedcorn сангийн тэтгэлэг болон ШУТС, UNDP, ADB-ийн санхүүжилттэй гадаад, дотоодын 10 төсөлд удирдагч, зохицуулагч, гүйцэтгэгчээр ажиллаж, 25 шинжлэх ухааны төслийн тайлан, зөвлөмж, аргачлалыг үйлдвэрлэлд нэвтрүүлсэн. Эх орны 50 үйлдвэрийн 100 гаруй салбар нэгжид санхүү, бүртгэл, өртгийн системийг сайжруулжээ.\n\nНийт 693 бүтээл туурвисны 100 гаруй нь туршилт нэвтрэлт бөгөөд 120 товхимол (нэг сэдэвт бүтээл 56, төслийн тайлан, зөвлөмж 37, орчуулга, хянан найруулга, гарын авлага 31), 182 эрдэм шинжилгээний бүтээл (134 бичгийн ажил, 48 илтгэл), 287 сурталчилгааны өгүүлэл хэвлүүлсэн. Үүнээс 22 бүтээл орос хэл дээр, 47 бүтээл англи хэл дээр бичигдсэн.\n\n“Jaavaa’s Tsagaannuur Durvud, Bumbiin Medleg” цахим хуудсаа нээж, 287 сурталчилгааны өгүүллээ богино хэмжээний видео бичлэгийн хамт сонин хэвлэл болон өөрийн цахим хуудсаар түгээжээ.",
+  "intro_en": "Jaavaa Tumur, of the Khiad clan, is an accountant and economist. He earned his Ph.D. in economics in 1993, became an associate professor in 1996, received his Doctor of Science (Sc.D) in 2003, and was named full professor in 2006. He became a Certified Public Accountant of Mongolia in 1995 and has been licensed as an auditor in the Asia-Pacific region since 1998.\n\nHe has led, coordinated or worked on 10 Mongolian and international projects funded by the ARC research center, the POSCO TJ Park Foundation, CIMA's Seedcorn fund, the Science and Technology Foundation, UNDP and ADB. He brought 25 research reports, recommendations and methods into practice, improving accounting and costing systems in more than 100 departments of 50 Mongolian factories.\n\nIn total he has produced 693 works, more than 100 of them put into practice. These include 120 books and booklets (56 monographs, 37 project reports and recommendations, and 31 translations, edited volumes and handbooks), 182 research works (134 papers and 48 conference talks) and 287 popular articles. 22 of his works are in Russian and 47 in English.\n\nHe also runs the online page “Jaavaa’s Tsagaannuur Durvud, Bumbiin Medleg”, where he has shared his 287 popular articles together with short videos.",
+  "cv_heading_mn": "Анкет",
+  "cv_heading_en": "CV",
+  "cv": [
+    {
+      "years": "1993",
+      "text_mn": "Эдийн засгийн ухааны доктор (Ph.D)",
+      "text_en": "Ph.D. in economics"
+    },
+    {
+      "years": "1995",
+      "text_mn": "Монгол Улсын мэргэшсэн нягтлан бодогч",
+      "text_en": "Certified Public Accountant of Mongolia"
+    },
+    {
+      "years": "1996",
+      "text_mn": "Дэд профессор",
+      "text_en": "Associate professor"
+    },
+    {
+      "years": "1998 –",
+      "text_mn": "Ази, Номхон далайн бүсийн аудиторын эрх",
+      "text_en": "Licensed auditor, Asia-Pacific region"
+    },
+    {
+      "years": "2003",
+      "text_mn": "Шинжлэх ухааны доктор (Sc.D)",
+      "text_en": "Doctor of Science (Sc.D) in economics"
+    },
+    {
+      "years": "2006",
+      "text_mn": "Профессор",
+      "text_en": "Full professor"
+    }
+  ],
+  "positions_heading_mn": "Эрхэлж байсан албан тушаал",
+  "positions_heading_en": "Positions held",
+  "positions": [
+    {
+      "text_mn": "МУИС, Бизнесийн сургуулийн нягтлан бодох бүртгэлийн хөтөлбөрийн багш, эрдэмтэн нарийн бичгийн дарга, зөвлөх профессор",
+      "text_en": "Lecturer in the accounting program, academic secretary and consulting professor, Business School, National University of Mongolia"
+    },
+    {
+      "text_mn": "ШУА-ийн дэргэдэх эдийн засгийн мэргэжлээр боловсролын доктор, шинжлэх ухааны докторын зэрэг хамгаалуулах зөвлөлийн гишүүн",
+      "text_en": "Member of the council for Ph.D. and Sc.D. defenses in economics, Mongolian Academy of Sciences"
+    },
+    {
+      "text_mn": "Монголын Мэргэшсэн Нягтлан Бодогчдын Институтийн удирдах зөвлөлийн гишүүн, бизнес орчны нягтлан бодох бүртгэлийн хорооны дарга",
+      "text_en": "Board member of the Mongolian Institute of Certified Public Accountants, and chair of its business accounting committee"
+    },
+    {
+      "text_mn": "“Санхүүгийн мэдээ” сонин, “Эдийн засаг: онол, практик”, “Бизнес ба инноваци” сэтгүүлийн редакцийн гишүүн",
+      "text_en": "Editorial board member of the “Financial News” newspaper and the journals “Economics: Theory and Practice” and “Business and Innovation”"
+    },
+    {
+      "text_mn": "НИММ аудит ХХК-ийн зөвлөх аудитор",
+      "text_en": "Consulting auditor, NIMM Audit LLC"
+    }
+  ],
+  "works_heading_mn": "Бүтээлийн жагсаалт",
+  "works_heading_en": "List of works",
+  "works_stats": [
+    {
+      "number": "693",
+      "label_mn": "Нийт бүтээл",
+      "label_en": "Works in total"
+    },
+    {
+      "number": "120",
+      "label_mn": "Ном, товхимол",
+      "label_en": "Books and booklets"
+    },
+    {
+      "number": "56",
+      "label_mn": "Нэг сэдэвт бүтээл",
+      "label_en": "Monographs"
+    },
+    {
+      "number": "37",
+      "label_mn": "Төслийн тайлан, зөвлөмж",
+      "label_en": "Project reports"
+    },
+    {
+      "number": "182",
+      "label_mn": "Эрдэм шинжилгээний бүтээл",
+      "label_en": "Research works"
+    },
+    {
+      "number": "48",
+      "label_mn": "Илтгэл",
+      "label_en": "Conference talks"
+    },
+    {
+      "number": "287",
+      "label_mn": "Сурталчилгааны өгүүлэл",
+      "label_en": "Popular articles"
+    },
+    {
+      "number": "22 / 47",
+      "label_mn": "Орос / англи хэл дээр",
+      "label_en": "In Russian / English"
+    }
+  ],
+  "ebooks_heading_mn": "Цахим номын жагсаалт",
+  "ebooks_heading_en": "E-book list",
+  "ebooks_note_mn": "Эдгээр бүтээл www.esan.mn болон МУИС-ийн цахим номын санд байршсан (2023).",
+  "ebooks_note_en": "These works are available on www.esan.mn and in the National University of Mongolia's online library (2023).",
+  "photos_heading_mn": "Фото",
+  "photos_heading_en": "Photos",
+  "photos": [
+    {
+      "image": "",
+      "caption_mn": "[Тайлбар, он]",
+      "caption_en": "[Caption, year]"
+    },
+    {
+      "image": "",
+      "caption_mn": "[Тайлбар, он]",
+      "caption_en": "[Caption, year]"
+    },
+    {
+      "image": "",
+      "caption_mn": "[Тайлбар, он]",
+      "caption_en": "[Caption, year]"
+    },
+    {
+      "image": "",
+      "caption_mn": "[Тайлбар, он]",
+      "caption_en": "[Caption, year]"
+    }
+  ]
+}

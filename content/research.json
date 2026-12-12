@@ -1,0 +1,36 @@
+{
+  "menu_mn": "Судалгааны бүтээл",
+  "menu_en": "Research",
+  "intro_mn": "Нягтлан бодох бүртгэл, өртгийн удирдлагын чиглэлээр монгол, орос, англи хэл дээр туурвисан эрдэм шинжилгээний бүтээлүүд.",
+  "intro_en": "Research on accounting and cost management, written in Mongolian, Russian and English.",
+  "groups": [
+    {
+      "title_mn": "Олон улсын хурал: фото, видео",
+      "title_en": "International conferences: photos and videos",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Гарчиг]",
+          "title_en": "[Title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    }
+  ]
+}

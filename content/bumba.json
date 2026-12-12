@@ -1,0 +1,113 @@
+{
+  "menu_mn": "Бумбын мэдлэг",
+  "menu_en": "Bumba's knowledge",
+  "intro_mn": "Амьдрал, түүх, ном зохиолын тухай эргэцүүлэл.",
+  "intro_en": "Reflections on life, history and books.",
+  "link": "https://www.facebook.com/groups/262322958589601",
+  "groups": [
+    {
+      "title_mn": "Алтан судар",
+      "title_en": "Golden sutra",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "Би хэн бэ?",
+          "title_en": "Who am I?",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "Есөн хүсэл",
+          "title_en": "Nine wishes",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "Хоёрын амьдрал",
+          "title_en": "A life for two",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "Хүмүүс ба эрдэмтдийн тухай",
+          "title_en": "On people and scholars",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Монгол түүх",
+      "title_en": "Mongolian history",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "Товч түүх",
+          "title_en": "A short history",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "Овооны тухай",
+          "title_en": "About the ovoo",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Ном танилцуулга",
+      "title_en": "Book reviews",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "Монгол хүн",
+          "title_en": "The Mongolian person",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "Монголын нууц товчоо",
+          "title_en": "The Secret History of the Mongols",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    }
+  ]
+}

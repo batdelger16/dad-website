@@ -1,0 +1,100 @@
+{
+  "menu_mn": "Видео",
+  "menu_en": "Videos",
+  "intro_mn": "",
+  "intro_en": "",
+  "groups": [
+    {
+      "title_mn": "Урлаг",
+      "title_en": "Arts",
+      "note_mn": "Найрал дуу, бүжиг, робот гэх мэт",
+      "note_en": "Choir, dance, robots and more",
+      "items": [
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Спорт",
+      "title_en": "Sports",
+      "note_mn": "Гимнастик, ширээний теннис, сагсан бөмбөг",
+      "note_en": "Gymnastics, table tennis, basketball",
+      "items": [
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        },
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Шашин",
+      "title_en": "Religion",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title_mn": "Хурим, найр",
+      "title_en": "Weddings and celebrations",
+      "note_mn": "",
+      "note_en": "",
+      "items": [
+        {
+          "title_mn": "[Бичлэгийн нэр]",
+          "title_en": "[Video title]",
+          "year": "",
+          "text_mn": "",
+          "text_en": "",
+          "image": "",
+          "youtube_link": "",
+          "link": ""
+        }
+      ]
+    }
+  ]
+}
