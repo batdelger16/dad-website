@@ -1,4 +1,4 @@
-# Т.Жааваа — biography website
+# Хиад Төмөрийн Жааваа — biography website
 
 Bilingual (Mongolian / English) website with five sections:
 1. Нүүр (Home): introduction, CV, list of works, e-book list, photos

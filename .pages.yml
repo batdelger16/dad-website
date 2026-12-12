@@ -12,16 +12,16 @@ content:
     path: content/site.json
     fields:
       - name: name_mn
-        label: "Нэр (дээд мөр) / Short name (Монгол)"
+        label: "Нэр / Name (Монгол)"
         type: string
       - name: name_en
-        label: "Нэр (дээд мөр) / Short name (English)"
+        label: "Нэр / Name (English)"
         type: string
       - name: fullname_mn
-        label: "Бүтэн нэр / Full name (Монгол)"
+        label: "Нэмэлт нэр (заавал биш) / Second name line (optional) (Монгол)"
         type: string
       - name: fullname_en
-        label: "Бүтэн нэр / Full name (English)"
+        label: "Нэмэлт нэр (заавал биш) / Second name line (optional) (English)"
         type: string
       - name: title_mn
         label: "Цол, сургууль / Title and university (Монгол)"

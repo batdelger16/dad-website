@@ -183,7 +183,7 @@
     var ht = el('div', 'hero-text');
     ht.appendChild(el('p', 'eyebrow', t(s, 'title')));
     ht.appendChild(el('h1', null, t(s, 'name')));
-    ht.appendChild(el('p', 'fullname', t(s, 'fullname')));
+    if (t(s, 'fullname') && t(s, 'fullname') !== t(s, 'name')) ht.appendChild(el('p', 'fullname', t(s, 'fullname')));
     hero.appendChild(ht);
     main.appendChild(hero);
 
